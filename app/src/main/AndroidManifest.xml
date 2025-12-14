@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/cold_war_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/cold_war_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ColdWar"
+        tools:targetApi="31">
+
+        <!-- Front Activity - Initial entry point for the app -->
+        <activity
+            android:name=".Front"
+            android:screenOrientation="landscape"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ColdWar"
+            android:immersive="true"
+            android:configChanges="orientation|screenSize"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MainActivity, can be started later from Front Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:screenOrientation="landscape"
+            android:theme="@style/Theme.ColdWar"
+            android:immersive="true"
+            android:configChanges="orientation|screenSize"
+            android:windowSoftInputMode="adjustResize">
+            <!-- No MAIN intent filter here, as this won't be a launcher activity -->
+        </activity>
+
+    </application>
+
+</manifest>

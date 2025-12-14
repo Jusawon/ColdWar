@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@color/black"
+    >
+
+    <ImageView
+        android:id="@+id/Background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/tanksplashart"
+       />
+
+    <ImageView
+        android:id="@+id/ColdWarTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="100dp"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentTop="true"
+        android:src="@drawable/cold_war" />
+
+    <ImageButton
+        android:id="@+id/StartButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/startbutton"
+        android:background="@null"/>
+
+    <ImageButton
+        android:id="@+id/ExitButton"
+        android:text="Exit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/StartButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/exitbutton"
+        android:background="@null"/>
+
+    <LinearLayout
+        android:id="@+id/OptionsBase"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="horizontal"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <ImageButton
+            android:id="@+id/SinglePlayer"
+            android:layout_width="200dp"
+            android:layout_height="300dp"
+            android:layout_weight="1"
+            android:src="@drawable/singlesplashart" />
+
+        <Space
+            android:layout_width="20dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/MultiPlayer"
+            android:layout_width="200dp"
+            android:layout_height="300dp"
+            android:layout_weight="1"
+            android:src="@drawable/multisplashart" />
+
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/CancelButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="60dp"
+        android:layout_toRightOf="@id/OptionsBase"
+        android:background="@null"
+        android:src="@drawable/cancelbutton"
+        android:visibility="invisible"
+        tools:visibility="visible" />
+
+
+</RelativeLayout>
